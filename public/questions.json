@@ -1,0 +1,2377 @@
+{
+  "questions": [
+    {
+      "id": "a44093188832",
+      "category": "文型",
+      "prompt": "Sはどのような言葉ですか",
+      "answer": "主語。～は、～がと訳すことば",
+      "acceptable": []
+    },
+    {
+      "id": "5fc70271f16b",
+      "category": "文型",
+      "prompt": "Cとはどのような言葉ですか",
+      "answer": "補語。Sとイコールで結ばれる",
+      "acceptable": []
+    },
+    {
+      "id": "4ff7af5b8ecc",
+      "category": "文型",
+      "prompt": "Oとはどのような言葉ですか",
+      "answer": "目的語。～をと訳す言葉",
+      "acceptable": []
+    },
+    {
+      "id": "aa8718d0d30e",
+      "category": "文型",
+      "prompt": "文型上の副詞について言えること3つ",
+      "answer": "１動詞にかかる２文のどこにあってもよい３1つの文にいくつあってもよい",
+      "acceptable": []
+    },
+    {
+      "id": "97bfc019b2ef",
+      "category": "文型",
+      "prompt": "90％以上の英文はどの文型になるか",
+      "answer": "第一文型、第二文型、第三文型のいずれか",
+      "acceptable": []
+    },
+    {
+      "id": "7192563bd2bf",
+      "category": "文型",
+      "prompt": "第一文型、第二文型、第三文型はどのように訳すか",
+      "answer": "主語の次は後ろから前に訳す",
+      "acceptable": []
+    },
+    {
+      "id": "b3f269e74a27",
+      "category": "文型",
+      "prompt": "どの文型になるかは何によって決まるか",
+      "answer": "動詞によって決まる",
+      "acceptable": []
+    },
+    {
+      "id": "4c74c6ffc27b",
+      "category": "文型",
+      "prompt": "自動詞があるとどの文型になるか",
+      "answer": "第一文型",
+      "acceptable": []
+    },
+    {
+      "id": "5b2f41c05944",
+      "category": "不定詞",
+      "prompt": "不定詞とは何ですか",
+      "answer": "to + 動詞の原形",
+      "acceptable": []
+    },
+    {
+      "id": "35f6872bd8dc",
+      "category": "不定詞",
+      "prompt": "私は学校に行く",
+      "answer": "I go to school.",
+      "acceptable": []
+    },
+    {
+      "id": "08ef63e417d3",
+      "category": "不定詞",
+      "prompt": "私は泳ぐことが好きだ",
+      "answer": "I like to swim.",
+      "acceptable": []
+    },
+    {
+      "id": "5eda9e4acbe3",
+      "category": "不定詞",
+      "prompt": "私は読むための本が欲しい",
+      "answer": "I want a book to read.",
+      "acceptable": []
+    },
+    {
+      "id": "0253d4fd50af",
+      "category": "不定詞",
+      "prompt": "私は英語を勉強するためにアメリカに行くでしょう",
+      "answer": "I will go to America to study English.",
+      "acceptable": []
+    },
+    {
+      "id": "022594ea95ab",
+      "category": "不定詞",
+      "prompt": "私はあなたに会えて嬉しいです",
+      "answer": "I am glad to see you.",
+      "acceptable": []
+    },
+    {
+      "id": "4eaf58f4ea82",
+      "category": "不定詞",
+      "prompt": "不定詞 to の意味を④つあげてください",
+      "answer": "①こと ②ための ③ために ④〜して",
+      "acceptable": []
+    },
+    {
+      "id": "950ddb34ae22",
+      "category": "不定詞",
+      "prompt": "「to + 動詞の原形」をなぜ不定詞と呼びますか",
+      "answer": "to の意味が一つに定まっていないから",
+      "acceptable": []
+    },
+    {
+      "id": "a4d1831ef51e",
+      "category": "不定詞",
+      "prompt": "名詞とは何ですか",
+      "answer": "物の名前",
+      "acceptable": []
+    },
+    {
+      "id": "5009dc8654d7",
+      "category": "不定詞",
+      "prompt": "形容詞とは何ですか",
+      "answer": "名詞にかかる言葉",
+      "acceptable": []
+    },
+    {
+      "id": "a6a32ec88468",
+      "category": "不定詞",
+      "prompt": "副詞とは何ですか",
+      "answer": "文型上は動詞にかかる／品詞上は動詞・形容詞・副詞にかかる",
+      "acceptable": []
+    },
+    {
+      "id": "013de686a8f8",
+      "category": "不定詞",
+      "prompt": "私はプールで泳ぐことが好きだ",
+      "answer": "I like to swim in the pool.",
+      "acceptable": []
+    },
+    {
+      "id": "627bf700affe",
+      "category": "不定詞",
+      "prompt": "私は飲むためのいくらかの水が欲しい",
+      "answer": "I want some water to drink.",
+      "acceptable": []
+    },
+    {
+      "id": "b2e6c05c4117",
+      "category": "不定詞",
+      "prompt": "私は本を読むために図書館に行った",
+      "answer": "I went to the library to read books.",
+      "acceptable": []
+    },
+    {
+      "id": "3091d83f38aa",
+      "category": "不定詞",
+      "prompt": "私はその知らせを聞いて嬉しいです",
+      "answer": "I am glad to hear the news.",
+      "acceptable": []
+    },
+    {
+      "id": "1c5e159c5077",
+      "category": "不定詞",
+      "prompt": "私はアメリカに行きたい",
+      "answer": "I want to go to America.",
+      "acceptable": []
+    },
+    {
+      "id": "3cdea06b4d8f",
+      "category": "不定詞",
+      "prompt": "私は英語を話そうとした",
+      "answer": "I tried to speak English.",
+      "acceptable": []
+    },
+    {
+      "id": "8310c428c08e",
+      "category": "不定詞",
+      "prompt": "私はテニスをすることが好きだ",
+      "answer": "I like to play tennis. = I like playing tennis.",
+      "acceptable": []
+    },
+    {
+      "id": "f71537144ada",
+      "category": "受動態",
+      "prompt": "I like Tom.（日本語に訳してください）",
+      "answer": "私はトムを好きだ。",
+      "acceptable": []
+    },
+    {
+      "id": "c8a92add6388",
+      "category": "受動態",
+      "prompt": "Tom is liked by me.",
+      "answer": "トムは私によって好かれている。",
+      "acceptable": []
+    },
+    {
+      "id": "2bcc12ce5b01",
+      "category": "受動態",
+      "prompt": "能動態とは何ですか。また、受動態とはどういう表現ですか。",
+      "answer": "能動態：〜を という目的語がある文。／受動態：「〜られる、〜られた」という受け身の表現。",
+      "acceptable": []
+    },
+    {
+      "id": "65da69c7ca1c",
+      "category": "受動態",
+      "prompt": "受動態の文に英語上必ずあるものは何ですか。",
+      "answer": "be動詞 + 過去分詞",
+      "acceptable": []
+    },
+    {
+      "id": "61d6c570ffde",
+      "category": "受動態",
+      "prompt": "「〜を」という目的語をとらない動詞を何と呼びますか。",
+      "answer": "自動詞",
+      "acceptable": []
+    },
+    {
+      "id": "8d37f394e986",
+      "category": "受動態",
+      "prompt": "「〜を」という目的語をとる動詞を何と呼びますか。",
+      "answer": "他動詞",
+      "acceptable": []
+    },
+    {
+      "id": "135c2015a2e3",
+      "category": "受動態",
+      "prompt": "次の動詞は自動詞か他動詞か答えてください。（1）go 行く （2）come 来る （3）make 作る （4）know 知っている （5）like 好きである （6）speak 話す （7）stop 止まる （8）stop 止める",
+      "answer": "(1)自動詞 (2)自動詞 (3)他動詞 (4)他動詞 (5)他動詞 (6)他動詞 (7)自動詞 (8)他動詞",
+      "acceptable": []
+    },
+    {
+      "id": "5da2ca3389f6",
+      "category": "受動態",
+      "prompt": "I live in Tokyo.（受動態の文にしてください）",
+      "answer": "（受動態にはできない：in Tokyo は目的語でなく副詞）",
+      "acceptable": []
+    },
+    {
+      "id": "b1e7dc05fcb0",
+      "category": "受動態",
+      "prompt": "Tom likes me.（日本語に訳してください）",
+      "answer": "トムは私を好きだ。",
+      "acceptable": []
+    },
+    {
+      "id": "5085819b5512",
+      "category": "受動態",
+      "prompt": "I am liked by Tom.",
+      "answer": "私はトムによって好かれている。",
+      "acceptable": []
+    },
+    {
+      "id": "8393bc4682f9",
+      "category": "受動態",
+      "prompt": "能動態のどの部分が主語になるのが受動態ですか。",
+      "answer": "能動態の目的語",
+      "acceptable": []
+    },
+    {
+      "id": "572bfdcc0d49",
+      "category": "受動態",
+      "prompt": "受動態のどの部分が主語になるのが能動態ですか。",
+      "answer": "受動態の by 行為者",
+      "acceptable": []
+    },
+    {
+      "id": "a0787fc23dbc",
+      "category": "受動態",
+      "prompt": "受動態に使われる動詞は自動詞ですか、それとも他動詞ですか。",
+      "answer": "他動詞",
+      "acceptable": []
+    },
+    {
+      "id": "d1bdd64e691e",
+      "category": "受動態",
+      "prompt": "Tom liked me three years ago.（日本語に訳してください）",
+      "answer": "トムは3年前、私を好きだった。",
+      "acceptable": []
+    },
+    {
+      "id": "826fba43eb4d",
+      "category": "受動態",
+      "prompt": "I was liked by Tom three years ago.",
+      "answer": "私は3年前、トムによって好かれていた。",
+      "acceptable": []
+    },
+    {
+      "id": "2f50dedc1e8b",
+      "category": "受動態",
+      "prompt": "過去の受動態の文は何が過去になりますか。",
+      "answer": "be動詞が過去になる。",
+      "acceptable": []
+    },
+    {
+      "id": "76349071f42e",
+      "category": "受動態",
+      "prompt": "日本語（質問・例文）",
+      "answer": "英語（回答・例文）",
+      "acceptable": []
+    },
+    {
+      "id": "26e26588d6e1",
+      "category": "受動態",
+      "prompt": "English is spoken in America.（日本語に訳してください）",
+      "answer": "英語はアメリカで話されている。",
+      "acceptable": []
+    },
+    {
+      "id": "447e4d670ad7",
+      "category": "受動態",
+      "prompt": "規則変化動詞とは何ですか",
+      "answer": "動詞の原形に -ed をつけて過去・過去分詞になるもの",
+      "acceptable": []
+    },
+    {
+      "id": "1ee78ca38fc6",
+      "category": "受動態",
+      "prompt": "不規則変化動詞とは何ですか",
+      "answer": "動詞の原形に -ed をつけても過去・過去分詞にならないもの",
+      "acceptable": []
+    },
+    {
+      "id": "f87da279ca40",
+      "category": "受動態",
+      "prompt": "例：speak – spoke – spoken / make – made – made",
+      "answer": "This car is made in Japan.（この車は日本で作られている）",
+      "acceptable": []
+    },
+    {
+      "id": "0526182e3358",
+      "category": "受動態",
+      "prompt": "受動態のどの部分が主語になるのが能動態ですか",
+      "answer": "by 行為者の行為者",
+      "acceptable": []
+    },
+    {
+      "id": "3cc84346b4a7",
+      "category": "受動態",
+      "prompt": "Japanese is spoken in Japan.",
+      "answer": "日本語は日本で話されている。",
+      "acceptable": []
+    },
+    {
+      "id": "136f5dfec680",
+      "category": "受動態",
+      "prompt": "We speak Japanese in Japan.",
+      "answer": "私たちは日本で日本語を話す。",
+      "acceptable": []
+    },
+    {
+      "id": "2a97565560a2",
+      "category": "受動態",
+      "prompt": "Is English spoken in America?",
+      "answer": "英語はアメリカで話されているか。",
+      "acceptable": []
+    },
+    {
+      "id": "235c591a4ce3",
+      "category": "受動態",
+      "prompt": "Do they speak English in America?",
+      "answer": "彼らはアメリカで英語を話すか。",
+      "acceptable": []
+    },
+    {
+      "id": "ad2e9180bc0f",
+      "category": "受動態",
+      "prompt": "Chinese is not spoken in Japan.",
+      "answer": "中国語は日本で話されていない。",
+      "acceptable": []
+    },
+    {
+      "id": "d346b74c7c27",
+      "category": "受動態",
+      "prompt": "We do not speak Chinese in Japan.",
+      "answer": "私たちは日本で中国語を話さない。",
+      "acceptable": []
+    },
+    {
+      "id": "d00b830a1303",
+      "category": "受動態",
+      "prompt": "He can play tennis.",
+      "answer": "彼はテニスをすることができる。",
+      "acceptable": []
+    },
+    {
+      "id": "f9dc86796b1f",
+      "category": "受動態",
+      "prompt": "Tennis can be played by him.",
+      "answer": "テニスは彼によってされることができる。",
+      "acceptable": []
+    },
+    {
+      "id": "623713866317",
+      "category": "受動態",
+      "prompt": "He has played tennis before.",
+      "answer": "彼は以前テニスをしたことがある。",
+      "acceptable": []
+    },
+    {
+      "id": "e3f97f1135f8",
+      "category": "受動態",
+      "prompt": "Tennis has been played by him before.",
+      "answer": "テニスは以前彼によってされたことがある。",
+      "acceptable": []
+    },
+    {
+      "id": "018b4a4946c2",
+      "category": "受動態",
+      "prompt": "He looked at me.",
+      "answer": "彼は私を見た。",
+      "acceptable": []
+    },
+    {
+      "id": "8df2660b0658",
+      "category": "受動態",
+      "prompt": "I was looked at by him.",
+      "answer": "私は彼によって見られた。",
+      "acceptable": []
+    },
+    {
+      "id": "b6f11c0de583",
+      "category": "受動態",
+      "prompt": "by 行為者がない受動態はどのように考えて能動態の文を作りますか",
+      "answer": "一般の人々(by them, by us, by you)を補って能動態にする",
+      "acceptable": []
+    },
+    {
+      "id": "36aa0cce8877",
+      "category": "受動態",
+      "prompt": "日本語は日本で話されている",
+      "answer": "Japanese is spoken in Japan.",
+      "acceptable": []
+    },
+    {
+      "id": "6cd5ca13f6dd",
+      "category": "受動態",
+      "prompt": "私たちは日本で日本語を話す",
+      "answer": "We speak Japanese in Japan.",
+      "acceptable": []
+    },
+    {
+      "id": "529abf6d5483",
+      "category": "受動態",
+      "prompt": "英語はアメリカで話されているか",
+      "answer": "Is English spoken in America?",
+      "acceptable": []
+    },
+    {
+      "id": "5c2d1a84e1f7",
+      "category": "受動態",
+      "prompt": "彼らはアメリカで英語を話すか",
+      "answer": "Do they speak English in America?",
+      "acceptable": []
+    },
+    {
+      "id": "deede4d85a91",
+      "category": "受動態",
+      "prompt": "中国語は日本で話されていない",
+      "answer": "Chinese is not spoken in Japan.",
+      "acceptable": []
+    },
+    {
+      "id": "52acf0c4fe19",
+      "category": "受動態",
+      "prompt": "私たちは日本で中国語を話さない",
+      "answer": "We do not speak Chinese in Japan.",
+      "acceptable": []
+    },
+    {
+      "id": "f950f9b4ee51",
+      "category": "受動態",
+      "prompt": "彼はテニスをすることができる",
+      "answer": "He can play tennis.",
+      "acceptable": []
+    },
+    {
+      "id": "b5fda7afe539",
+      "category": "受動態",
+      "prompt": "テニスは彼によってされることができる",
+      "answer": "Tennis can be played by him.",
+      "acceptable": []
+    },
+    {
+      "id": "05ae7aa44e5f",
+      "category": "受動態",
+      "prompt": "彼は以前テニスをしたことがある",
+      "answer": "He has played tennis before.",
+      "acceptable": []
+    },
+    {
+      "id": "a8a1909c5893",
+      "category": "受動態",
+      "prompt": "テニスは以前彼によってされたことがある",
+      "answer": "Tennis has been played by him before.",
+      "acceptable": []
+    },
+    {
+      "id": "2be50127b015",
+      "category": "受動態",
+      "prompt": "彼は私を見た",
+      "answer": "He looked at me.",
+      "acceptable": []
+    },
+    {
+      "id": "7e535a0aac94",
+      "category": "受動態",
+      "prompt": "私は彼によって見られた",
+      "answer": "I was looked at by him.",
+      "acceptable": []
+    },
+    {
+      "id": "5e5b745b9527",
+      "category": "従文接続詞",
+      "prompt": "I know that he is young.（日本語に訳し、主文と従文をそれぞれ示してください）",
+      "answer": "私は彼が若いと知っている。／主文：I know（私は知っている）／従文：that he is young（彼が若いということ）",
+      "acceptable": []
+    },
+    {
+      "id": "22f7c6d7c4ab",
+      "category": "従文接続詞",
+      "prompt": "that s+v の意味と品詞を答えてください",
+      "answer": "意味：「〜ということ」／品詞：従属接続詞",
+      "acceptable": []
+    },
+    {
+      "id": "2f89799f93c3",
+      "category": "従文接続詞",
+      "prompt": "I think he is young.（日本語に訳してください）",
+      "answer": "私は彼が若いと思う。",
+      "acceptable": []
+    },
+    {
+      "id": "5c1294c6e21e",
+      "category": "従文接続詞",
+      "prompt": "think と he の間に何が省略されていますか",
+      "answer": "従属接続詞 that",
+      "acceptable": []
+    },
+    {
+      "id": "f33853bfbf77",
+      "category": "従文接続詞",
+      "prompt": "主文の S と従文の S はそれぞれどう訳しますか",
+      "answer": "主文の S は「〜は」、従文の S は「〜が」と訳す",
+      "acceptable": []
+    },
+    {
+      "id": "cb90dcb63d8e",
+      "category": "従文接続詞",
+      "prompt": "When was he born?（when の意味と品詞を答えてください）",
+      "answer": "意味：「いつ」／品詞：疑問詞",
+      "acceptable": []
+    },
+    {
+      "id": "430575f0bc8e",
+      "category": "従文接続詞",
+      "prompt": "I was happy when he was born.（when s+v の意味と品詞を答えてください）",
+      "answer": "意味：「〜するとき」／品詞：従属接続詞",
+      "acceptable": []
+    },
+    {
+      "id": "7e8a66017983",
+      "category": "従文接続詞",
+      "prompt": "When he was born, I was happy.",
+      "answer": "彼が生まれたとき、私は幸せだった。",
+      "acceptable": []
+    },
+    {
+      "id": "082fc3990e26",
+      "category": "従文接続詞",
+      "prompt": "If he comes here tomorrow, I will be happy.（if s+v の意味と品詞を答えてください）",
+      "answer": "意味：「もし〜すれば」／品詞：従属接続詞",
+      "acceptable": []
+    },
+    {
+      "id": "2a4c86cd7dc8",
+      "category": "従文接続詞",
+      "prompt": "I like English because it is interesting.",
+      "answer": "私はそれがおもしろいので英語が好きだ。／because s+v：「〜なので」",
+      "acceptable": []
+    },
+    {
+      "id": "04032156bb15",
+      "category": "従文接続詞",
+      "prompt": "I studied English though I was tired.",
+      "answer": "私は疲れていたけれど英語を勉強した。／though s+v：「〜だけれど」",
+      "acceptable": []
+    },
+    {
+      "id": "b77139a81f19",
+      "category": "従文接続詞",
+      "prompt": "I studied English before I went to bed.",
+      "answer": "私は寝る前に英語を勉強した。／before s+v：「〜する前に」",
+      "acceptable": []
+    },
+    {
+      "id": "39b2f63d8131",
+      "category": "従文接続詞",
+      "prompt": "I went to bed after I studied English.",
+      "answer": "私は英語を勉強した後、寝た。／after s+v：「〜した後に」",
+      "acceptable": []
+    },
+    {
+      "id": "d1d083d4070f",
+      "category": "従文接続詞",
+      "prompt": "As soon as I came here, I became happy.",
+      "answer": "私がここに来るとすぐに、私は幸せになった。／as soon as s+v：「〜するとすぐに」",
+      "acceptable": []
+    },
+    {
+      "id": "2d24218e6791",
+      "category": "従文接続詞",
+      "prompt": "I will wait until Tom comes back.",
+      "answer": "私はトムが戻ってくるまで待つつもりです。／until s+v：「〜するまで」",
+      "acceptable": []
+    },
+    {
+      "id": "c55de0976f9e",
+      "category": "従文接続詞",
+      "prompt": "Unless you hurry up, you will be late for school.",
+      "answer": "もし急がなければ、あなたは学校に遅れるでしょう。／unless s+v：「もし〜しなければ」",
+      "acceptable": []
+    },
+    {
+      "id": "546a75663f93",
+      "category": "従文接続詞",
+      "prompt": "While I stayed in America, I met Tom.",
+      "answer": "私がアメリカに滞在している間、私はトムに会った。／while s+v：「〜している間」",
+      "acceptable": []
+    },
+    {
+      "id": "7327103a7531",
+      "category": "従文接続詞",
+      "prompt": "Once you visit America, you will like the country.",
+      "answer": "ひとたびあなたがアメリカを訪れれば、その国を好きになるでしょう。／once s+v：「ひとたび〜すれば」",
+      "acceptable": []
+    },
+    {
+      "id": "9659d448f76b",
+      "category": "従文接続詞",
+      "prompt": "日本語（質問・例文）",
+      "answer": "英語（回答・例文）",
+      "acceptable": []
+    },
+    {
+      "id": "c24c7d342fc0",
+      "category": "従文接続詞",
+      "prompt": "You must do as your teacher says.",
+      "answer": "あなたは先生が言うようにしなければならない。／as s+v：「〜するように」",
+      "acceptable": []
+    },
+    {
+      "id": "2aaa93bc8d1a",
+      "category": "従文接続詞",
+      "prompt": "As it is fine today, I want to go out.",
+      "answer": "今日晴れているので、私は出かけたい。／as s+v：「〜なので」",
+      "acceptable": []
+    },
+    {
+      "id": "eb3df158aa48",
+      "category": "従文接続詞",
+      "prompt": "Tom reads a book as he walks.",
+      "answer": "トムは歩きながら本を読む。／as s+v：「〜しながら」",
+      "acceptable": []
+    },
+    {
+      "id": "36f439325513",
+      "category": "従文接続詞",
+      "prompt": "The train left as I arrived at the station.",
+      "answer": "電車は私が駅に着いたとき出発した。／as s+v：「〜するとき」",
+      "acceptable": []
+    },
+    {
+      "id": "3807c701598e",
+      "category": "従文接続詞",
+      "prompt": "As time passes, the situation will get better.",
+      "answer": "時がたつにつれて、状況はもっと良くなるでしょう。／as s+v：「〜につれて」",
+      "acceptable": []
+    },
+    {
+      "id": "338aa6574d19",
+      "category": "従文接続詞",
+      "prompt": "I will be happy if he comes here tomorrow.（下線部は何節ですか）",
+      "answer": "副詞節",
+      "acceptable": []
+    },
+    {
+      "id": "584500fa1448",
+      "category": "従文接続詞",
+      "prompt": "I don’t know if he will come here tomorrow.",
+      "answer": "私は彼が明日ここに来るかどうか知らない。／if s+v：「〜かどうか」＝名詞節",
+      "acceptable": []
+    },
+    {
+      "id": "674894d10541",
+      "category": "従文接続詞",
+      "prompt": "if s+v の意味は何ですか",
+      "answer": "①副詞節「もし〜なら」②名詞節「〜かどうか」（= whether s+v）",
+      "acceptable": []
+    },
+    {
+      "id": "4f748cbcf3ca",
+      "category": "現在完了",
+      "prompt": "I am happy now.（日本語に訳してください）",
+      "answer": "私は今、幸せです。（時制＝現在）",
+      "acceptable": []
+    },
+    {
+      "id": "ec2b3eec100c",
+      "category": "現在完了",
+      "prompt": "I was happy then.（日本語に訳してください）",
+      "answer": "私はその時、幸せだった。（時制＝過去）",
+      "acceptable": []
+    },
+    {
+      "id": "c23ff377b148",
+      "category": "現在完了",
+      "prompt": "I have been happy until now.（日本語に訳してください）",
+      "answer": "私は今まで幸せだった（です）。（時制＝現在完了）",
+      "acceptable": []
+    },
+    {
+      "id": "ce26e6b83f2f",
+      "category": "現在完了",
+      "prompt": "現在完了を定義してください。また、現在完了の文に英語上必ずあるものは何ですか。",
+      "answer": "定義：過去から現在までの経験・継続・完了・結果を表す。必ず have/has + 受け身の意味のない過去分詞 がある。",
+      "acceptable": []
+    },
+    {
+      "id": "ce0c0d6175c5",
+      "category": "現在完了",
+      "prompt": "日本語（質問・例文）",
+      "answer": "英語（回答・例文）",
+      "acceptable": []
+    },
+    {
+      "id": "ff82573b3ccc",
+      "category": "現在完了",
+      "prompt": "He has lived in Tokyo.（経験・継続・完了を意味して日本語に訳してください）",
+      "answer": "経験：彼は東京に住んだことがある。／継続：彼はずっと東京に住んでいる。／完了：彼は東京に住んだところだ。",
+      "acceptable": []
+    },
+    {
+      "id": "3797310f7b41",
+      "category": "現在完了",
+      "prompt": "He has lived in Tokyo before.",
+      "answer": "彼は以前東京に住んだことがある。（経験）",
+      "acceptable": []
+    },
+    {
+      "id": "ff7985706729",
+      "category": "現在完了",
+      "prompt": "He has lived in Tokyo for three years.",
+      "answer": "彼は3年間ずっと東京に住んでいる。（継続）",
+      "acceptable": []
+    },
+    {
+      "id": "b4c8ad8fa6a3",
+      "category": "現在完了",
+      "prompt": "He has just lived in Tokyo.",
+      "answer": "彼はちょうど東京に住んだところだ。（完了）",
+      "acceptable": []
+    },
+    {
+      "id": "72e7dd40f4cd",
+      "category": "現在完了",
+      "prompt": "現在完了の結果以外の用法を決めるものは何ですか。",
+      "answer": "副詞によって決まる。",
+      "acceptable": []
+    },
+    {
+      "id": "5ab06c6403de",
+      "category": "現在完了",
+      "prompt": "He has gone to America.",
+      "answer": "彼はアメリカに行ってしまった。（結果）",
+      "acceptable": []
+    },
+    {
+      "id": "8f97b139eccc",
+      "category": "現在完了",
+      "prompt": "He has lost his pen.",
+      "answer": "彼はペンをなくしてしまった。（結果）",
+      "acceptable": []
+    },
+    {
+      "id": "d742ae137d78",
+      "category": "現在完了",
+      "prompt": "現在完了の結果の用法は何によって決まりますか。",
+      "answer": "動詞によって決まる（gone, lost など結果を表す動詞）。",
+      "acceptable": []
+    },
+    {
+      "id": "16186a35148f",
+      "category": "現在完了",
+      "prompt": "You have already finished your homework.",
+      "answer": "あなたはすでに宿題を終えている。（完了）",
+      "acceptable": []
+    },
+    {
+      "id": "a4eb1d00385a",
+      "category": "現在完了",
+      "prompt": "Have you finished your homework yet?",
+      "answer": "あなたはもう宿題を終えたか。（完了）",
+      "acceptable": []
+    },
+    {
+      "id": "0b41f08910b7",
+      "category": "現在完了",
+      "prompt": "You have not finished your homework yet.",
+      "answer": "あなたはまだ宿題を終えていない。（完了）",
+      "acceptable": []
+    },
+    {
+      "id": "01ca9c22bbe2",
+      "category": "現在完了",
+      "prompt": "現在完了の文に do, does, don’t, doesn’t, did, didn’t などの助動詞は使われますか。",
+      "answer": "使われない（これらは現在・過去に関係する助動詞）。",
+      "acceptable": []
+    },
+    {
+      "id": "2663471e9216",
+      "category": "現在完了",
+      "prompt": "I have been to America before.",
+      "answer": "私は以前アメリカに行ったことがある。（経験）",
+      "acceptable": []
+    },
+    {
+      "id": "97a7adc87a02",
+      "category": "現在完了",
+      "prompt": "I have just been to the station.",
+      "answer": "私はちょうど駅に行ってきたところだ。（完了）",
+      "acceptable": []
+    },
+    {
+      "id": "57aec8bf68a5",
+      "category": "現在完了",
+      "prompt": "have been to〜 の意味は何ですか。",
+      "answer": "①〜に行ったことがある（経験）②〜に行ってきたところだ（完了）",
+      "acceptable": []
+    },
+    {
+      "id": "14afdc082acf",
+      "category": "現在完了",
+      "prompt": "私は3年前アメリカに行ったことがある。（英語にしてください）",
+      "answer": "I went to America three years ago.（※現在完了ではなく過去形を用いる）",
+      "acceptable": []
+    },
+    {
+      "id": "642b312a6621",
+      "category": "現在完了",
+      "prompt": "現在完了は過去のみを表す副詞と共に使われますか。",
+      "answer": "使われない（現在完了は過去から現在までを表すため）。",
+      "acceptable": []
+    },
+    {
+      "id": "ce0c0d6175c5",
+      "category": "現在完了",
+      "prompt": "日本語（質問・例文）",
+      "answer": "英語（回答・例文）",
+      "acceptable": []
+    },
+    {
+      "id": "5675242bf562",
+      "category": "現在完了",
+      "prompt": "私は3年間ずっとトムを知っている。（英語にしてください）",
+      "answer": "I have known Tom for three years.",
+      "acceptable": []
+    },
+    {
+      "id": "436df2de0900",
+      "category": "現在完了",
+      "prompt": "私は3時間ずっとテニスをしている。（英語にしてください）",
+      "answer": "I have been playing tennis for three hours.",
+      "acceptable": []
+    },
+    {
+      "id": "13a4fec53341",
+      "category": "現在完了",
+      "prompt": "あなたはどのくらい長くテニスをしているか。（英語にしてください）",
+      "answer": "How long have you been playing tennis?",
+      "acceptable": []
+    },
+    {
+      "id": "7508d8c7ce86",
+      "category": "現在完了",
+      "prompt": "know, play はそれぞれ動作を表しますか、状態を表しますか。",
+      "answer": "know = 状態を表す ／ play = 動作を表す",
+      "acceptable": []
+    },
+    {
+      "id": "cd29e16a143d",
+      "category": "現在完了",
+      "prompt": "現在完了の継続で動詞が動作を表すならば、必ずどうしますか。",
+      "answer": "必ず現在完了進行形にする",
+      "acceptable": []
+    },
+    {
+      "id": "80bc6bea56aa",
+      "category": "過去完了",
+      "prompt": "過去完了を定義し、英語上の形を説明してください。",
+      "answer": "定義：大過去から過去までの経験・継続・完了・結果を表す／または大過去のみを表す。／形：had + 過去分詞",
+      "acceptable": []
+    },
+    {
+      "id": "babc777b0eb1",
+      "category": "過去完了",
+      "prompt": "When Tom came here, I had already finished my homework.",
+      "answer": "トムがここに来た時、私はすでに宿題を終えていた。（完了）",
+      "acceptable": []
+    },
+    {
+      "id": "d4d14ba88c40",
+      "category": "過去完了",
+      "prompt": "I knew the place, because I had been there.",
+      "answer": "私はその場所を知っていた、なぜならそこに行ったことがあったからだ。（経験）",
+      "acceptable": []
+    },
+    {
+      "id": "64e8c0a7f280",
+      "category": "過去完了",
+      "prompt": "He had lived in Tokyo for three years before he came to Maebashi.",
+      "answer": "彼は前橋に来る前に、3年間ずっと東京に住んでいた。（継続）",
+      "acceptable": []
+    },
+    {
+      "id": "64e64c612ac8",
+      "category": "過去完了",
+      "prompt": "I lost the pen Tom had given to me.",
+      "answer": "私はトムが私にくれたペンをなくした。（大過去）",
+      "acceptable": []
+    },
+    {
+      "id": "dfb58a3efa43",
+      "category": "関係代名詞",
+      "prompt": "次の代名詞の意味と格を答えてください。（1）he （2）his （3）him",
+      "answer": "①he＝彼は（主格）②his＝彼の（所有格）③him＝彼を（目的格）",
+      "acceptable": []
+    },
+    {
+      "id": "ea3bdad36b83",
+      "category": "関係代名詞",
+      "prompt": "関係代名詞は何と何の代わりですか。",
+      "answer": "and＋代名詞の代わり",
+      "acceptable": []
+    },
+    {
+      "id": "dd112e4fe80c",
+      "category": "関係代名詞",
+      "prompt": "I know the boy and he can swim.（日本語に訳してください）",
+      "answer": "私はその少年を知っている、そして彼は泳ぐことができる。",
+      "acceptable": []
+    },
+    {
+      "id": "fe7d6ad218f8",
+      "category": "関係代名詞",
+      "prompt": "I know the boy [who can swim].",
+      "answer": "私は泳ぐことができるその少年を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "f97652d9ed9f",
+      "category": "関係代名詞",
+      "prompt": "I know the dog and it can run fast.（日本語に訳してください）",
+      "answer": "私はその犬を知っている、そしてそれは速く走ることができる。",
+      "acceptable": []
+    },
+    {
+      "id": "6e6c6e5ef60a",
+      "category": "関係代名詞",
+      "prompt": "I know the dog [which can run fast].",
+      "answer": "私は速く走ることができるその犬を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "4214de95b733",
+      "category": "関係代名詞",
+      "prompt": "先行詞とは何ですか。また、先行詞は何通りありますか。",
+      "answer": "関係代名詞以下の形容詞節がかかる名詞のこと。先行詞は「人」と「物」の2通り。",
+      "acceptable": []
+    },
+    {
+      "id": "7ebde8f7afdf",
+      "category": "関係代名詞",
+      "prompt": "主格の関係代名詞は、先行詞が人のとき・物のときそれぞれ何になりますか。",
+      "answer": "人→who, that ／ 物→which, that",
+      "acceptable": []
+    },
+    {
+      "id": "9a9f2c005c5b",
+      "category": "関係代名詞",
+      "prompt": "I know the boy and his father is a doctor.（日本語に訳してください）",
+      "answer": "私はその少年を知っている、そして彼の父親は医者だ。",
+      "acceptable": []
+    },
+    {
+      "id": "e75e2a8ddc69",
+      "category": "関係代名詞",
+      "prompt": "I know the boy [whose father is a doctor].",
+      "answer": "私は父親が医者であるその少年を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "362387e74b4f",
+      "category": "関係代名詞",
+      "prompt": "I know the house and its roof is red.（日本語に訳してください）",
+      "answer": "私はその家を知っている、そしてその屋根は赤い。",
+      "acceptable": []
+    },
+    {
+      "id": "91c523f9839c",
+      "category": "関係代名詞",
+      "prompt": "I know the house [whose roof is red].",
+      "answer": "私は屋根が赤いその家を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "e47c4452b167",
+      "category": "関係代名詞",
+      "prompt": "所有格の関係代名詞は先行詞が人でも物でも何になりますか。",
+      "answer": "whose",
+      "acceptable": []
+    },
+    {
+      "id": "17ecd0a7052e",
+      "category": "関係代名詞",
+      "prompt": "I know the boy and everyone likes him.（日本語に訳してください）",
+      "answer": "私はその少年を知っている、そしてみんなは彼を好きだ。",
+      "acceptable": []
+    },
+    {
+      "id": "d9f1b525bc12",
+      "category": "関係代名詞",
+      "prompt": "I know the boy [whom everyone likes].",
+      "answer": "私はみんなが好きなその少年を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "3f3176a7411d",
+      "category": "関係代名詞",
+      "prompt": "I know the house and everyone likes it.（日本語に訳してください）",
+      "answer": "私はその家を知っている、そしてみんなはそれを好きだ。",
+      "acceptable": []
+    },
+    {
+      "id": "cb4fc8c6e207",
+      "category": "関係代名詞",
+      "prompt": "I know the house [which everyone likes].",
+      "answer": "私はみんなが好きなその家を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "bd11684737f2",
+      "category": "関係代名詞",
+      "prompt": "目的格の関係代名詞は、先行詞が人のとき・物のときそれぞれ何になりますか。",
+      "answer": "人→whom, that, 省略 ／ 物→which, that, 省略",
+      "acceptable": []
+    },
+    {
+      "id": "b2ec3785ab57",
+      "category": "関係代名詞",
+      "prompt": "日本語（質問・例文）",
+      "answer": "英語（回答・例文）",
+      "acceptable": []
+    },
+    {
+      "id": "70eddccf18fa",
+      "category": "関係代名詞",
+      "prompt": "どの関係代名詞を使うかは何によって決まりますか。",
+      "answer": "①先行詞が人か物か ②andの文にしたときの代名詞の格",
+      "acceptable": []
+    },
+    {
+      "id": "f6a58880903f",
+      "category": "関係代名詞",
+      "prompt": "関係代名詞一覧（人／物）",
+      "answer": "人：主格 who, that ／ 所有格 whose ／ 目的格 whom, that, 省略可 ｜ 物：主格 which, that ／ 所有格 whose ／ 目的格 which, that, 省略可",
+      "acceptable": []
+    },
+    {
+      "id": "d84caef1b228",
+      "category": "関係代名詞",
+      "prompt": "The boy can run fast and he lives in Tokyo.（関係代名詞を使った複文にしなさい）",
+      "answer": "The boy who lives in Tokyo can run fast.",
+      "acceptable": []
+    },
+    {
+      "id": "e2bc4b02d528",
+      "category": "関係代名詞",
+      "prompt": "The boy who lives in Tokyo can run fast.（日本語に訳してください）",
+      "answer": "東京に住んでいるその少年は速く走ることができる。",
+      "acceptable": []
+    },
+    {
+      "id": "0a11893445ec",
+      "category": "関係代名詞",
+      "prompt": "I know the boy that runs fast.（日本語に訳して、関係代名詞の格を答えてください）",
+      "answer": "私は速く走るその少年を知っている。（主格の関係代名詞）",
+      "acceptable": []
+    },
+    {
+      "id": "b49caf914e98",
+      "category": "関係代名詞",
+      "prompt": "I know the boy whose father is a doctor.",
+      "answer": "私は父が医者であるその少年を知っている。（所有格の関係代名詞）",
+      "acceptable": []
+    },
+    {
+      "id": "7aad9676e841",
+      "category": "関係代名詞",
+      "prompt": "I know the boy that everyone likes.",
+      "answer": "私はみんなが好きなその少年を知っている。（目的格の関係代名詞）",
+      "acceptable": []
+    },
+    {
+      "id": "8e6fb64950b8",
+      "category": "関係代名詞",
+      "prompt": "主格の関係代名詞の後ろには何がきますか。",
+      "answer": "動詞または助動詞",
+      "acceptable": []
+    },
+    {
+      "id": "b614f5177027",
+      "category": "関係代名詞",
+      "prompt": "所有格の関係代名詞の後ろには何がきますか。",
+      "answer": "無冠詞の名詞",
+      "acceptable": []
+    },
+    {
+      "id": "e060051b3a84",
+      "category": "関係代名詞",
+      "prompt": "目的格の関係代名詞の後ろはどういう語順になりますか。",
+      "answer": "S＋V の語順",
+      "acceptable": []
+    },
+    {
+      "id": "7da6f7ae6c13",
+      "category": "関係代名詞",
+      "prompt": "I have three brothers, who are doctors.（日本語に訳してください）",
+      "answer": "私は3人の兄弟がいる、そして彼らは医者だ。",
+      "acceptable": []
+    },
+    {
+      "id": "da4c109ee036",
+      "category": "関係代名詞",
+      "prompt": "I know the boy, whom everyone likes.（日本語に訳してください）",
+      "answer": "私はその少年を知っている、そして彼をみんなは好きだ。",
+      "acceptable": []
+    },
+    {
+      "id": "2f85e49e8008",
+      "category": "関係代名詞",
+      "prompt": "先行詞の後にカンマがついた関係代名詞の文はどのように訳しますか。",
+      "answer": "先行詞を先に訳して「そして〜」と訳す。",
+      "acceptable": []
+    },
+    {
+      "id": "75900f0e26ec",
+      "category": "関係代名詞",
+      "prompt": "I know the house and Tom lives in it.",
+      "answer": "私はその家を知っている、そしてトムはその中に住んでいる。",
+      "acceptable": []
+    },
+    {
+      "id": "451ae69a5b68",
+      "category": "関係代名詞",
+      "prompt": "I know the house which Tom lives in.",
+      "answer": "私はトムが住んでいる家を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "5a64c7339b69",
+      "category": "関係代名詞",
+      "prompt": "I know the house in which Tom lives.",
+      "answer": "私はトムが住んでいる家を知っている。（関係代名詞を前に持ってこれる）",
+      "acceptable": []
+    },
+    {
+      "id": "80f5440efeae",
+      "category": "関係代名詞",
+      "prompt": "I know the thing which you want. = I know what you want.",
+      "answer": "私はあなたが欲しいものを知っている。／what＝「先行詞＋関係代名詞」を兼ねる語",
+      "acceptable": []
+    },
+    {
+      "id": "114ba0fd01b5",
+      "category": "関係副詞",
+      "prompt": "関係副詞は何と何の代わりですか。",
+      "answer": "and＋副詞 の代わり",
+      "acceptable": []
+    },
+    {
+      "id": "a8fd2136a80f",
+      "category": "関係副詞",
+      "prompt": "I know the house and Tony lives there.",
+      "answer": "私はその家を知っている、そしてトニーはそこに住んでいる。",
+      "acceptable": []
+    },
+    {
+      "id": "32c04621f54f",
+      "category": "関係副詞",
+      "prompt": "I know the house where Tony lives.",
+      "answer": "私はトニーが住んでいる家を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "fb50d235dc52",
+      "category": "関係副詞",
+      "prompt": "関係副詞 where はいつ使われますか。",
+      "answer": "先行詞が「場所」に関するとき",
+      "acceptable": []
+    },
+    {
+      "id": "c163e6f69355",
+      "category": "関係副詞",
+      "prompt": "I know the date and Tony was born then.",
+      "answer": "私はその日を知っている、そしてトニーはその時に生まれた。",
+      "acceptable": []
+    },
+    {
+      "id": "405609fa1e04",
+      "category": "関係副詞",
+      "prompt": "I know the date when Tony was born.",
+      "answer": "私はトニーが生まれた日を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "7b7a9c8cf13f",
+      "category": "関係副詞",
+      "prompt": "関係副詞 when はいつ使われますか。",
+      "answer": "先行詞が「時」に関するとき",
+      "acceptable": []
+    },
+    {
+      "id": "a149ec5039fc",
+      "category": "関係副詞",
+      "prompt": "I know the reason and Tony is angry for that reason.",
+      "answer": "私はその理由を知っている、そしてトニーはその理由で怒っている。",
+      "acceptable": []
+    },
+    {
+      "id": "da03c89dd82d",
+      "category": "関係副詞",
+      "prompt": "I know the reason why Tony is angry.",
+      "answer": "私はトニーが怒っている理由を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "951fdf62fd0b",
+      "category": "関係副詞",
+      "prompt": "関係副詞 why について説明してください。",
+      "answer": "先行詞は the reason のみ。the reason か why のどちらかを省略してもよい。",
+      "acceptable": []
+    },
+    {
+      "id": "ffe169837dc4",
+      "category": "関係副詞",
+      "prompt": "I like the way and Tony speaks in that way.",
+      "answer": "私はその方法が好きだ、そしてトニーはそんなふうに話す。",
+      "acceptable": []
+    },
+    {
+      "id": "813963173c84",
+      "category": "関係副詞",
+      "prompt": "I like the way Tony speaks.",
+      "answer": "私はトニーの話し方が好きだ。",
+      "acceptable": []
+    },
+    {
+      "id": "496f40a8eb7d",
+      "category": "関係副詞",
+      "prompt": "I like how Tony speaks.",
+      "answer": "私はトニーの話し方が好きだ。",
+      "acceptable": []
+    },
+    {
+      "id": "500d9edacf6e",
+      "category": "関係副詞",
+      "prompt": "関係副詞 how について説明してください。",
+      "answer": "先行詞は the way のみ。the way か how のどちらかを必ず省略する。",
+      "acceptable": []
+    },
+    {
+      "id": "ac6942162979",
+      "category": "助動詞",
+      "prompt": "I can swim.（日本語に訳してください）",
+      "answer": "私は泳ぐことができる。",
+      "acceptable": []
+    },
+    {
+      "id": "471edee20319",
+      "category": "助動詞",
+      "prompt": "You can swim.（日本語に訳してください）",
+      "answer": "あなたは泳ぐことができる。",
+      "acceptable": []
+    },
+    {
+      "id": "34ba07ce9385",
+      "category": "助動詞",
+      "prompt": "Tom can swim.（日本語に訳してください）",
+      "answer": "トムは泳ぐことができる。",
+      "acceptable": []
+    },
+    {
+      "id": "32aa76d501b0",
+      "category": "助動詞",
+      "prompt": "can = be able to の意味と品詞を答えてください",
+      "answer": "意味：「〜することができる」／can＝助動詞、be able to＝助動詞の意味を持つ言葉",
+      "acceptable": []
+    },
+    {
+      "id": "a97f9a5fa944",
+      "category": "助動詞",
+      "prompt": "He can swim.（肯定文）／Can he swim?（疑問文）／He cannot swim.（否定文）",
+      "answer": "彼は泳ぐことができる。／彼は泳ぐことができるか。／彼は泳ぐことができない。",
+      "acceptable": []
+    },
+    {
+      "id": "818a718fa5ec",
+      "category": "助動詞",
+      "prompt": "助動詞の疑問文・否定文の作り方を説明してください",
+      "answer": "疑問文：肯定文の主語と助動詞をひっくり返して最後に?をつける。／否定文：肯定文の助動詞の後に not をつける。",
+      "acceptable": []
+    },
+    {
+      "id": "29cef67d6ef9",
+      "category": "助動詞",
+      "prompt": "He will come here.（日本語に訳してください）",
+      "answer": "彼はここに来るでしょう。",
+      "acceptable": []
+    },
+    {
+      "id": "dabd930e1646",
+      "category": "助動詞",
+      "prompt": "will = be going to の意味と品詞を答えてください",
+      "answer": "意味：「〜するでしょう（単純未来）」「〜するつもりだ（意思未来）」／will＝助動詞、be going to＝助動詞の意味を持つ言葉",
+      "acceptable": []
+    },
+    {
+      "id": "4c3ec1e6c9de",
+      "category": "助動詞",
+      "prompt": "He will be able to come here tomorrow.（英語にしてください：「彼は明日ここに来ることができるでしょう。」）",
+      "answer": "He will be able to come here tomorrow.（※He will can come here tomorrow. は誤り）",
+      "acceptable": []
+    },
+    {
+      "id": "cadc2526f5e8",
+      "category": "助動詞",
+      "prompt": "一つの文に助動詞は二つ続きますか",
+      "answer": "続かない。",
+      "acceptable": []
+    },
+    {
+      "id": "e1b914e4695a",
+      "category": "助動詞",
+      "prompt": "You must go there.（日本語に訳してください）",
+      "answer": "あなたはそこに行かなければならない。",
+      "acceptable": []
+    },
+    {
+      "id": "133321c67f0d",
+      "category": "助動詞",
+      "prompt": "He must be rich.（日本語に訳してください）",
+      "answer": "彼は金持ちに違いない。",
+      "acceptable": []
+    },
+    {
+      "id": "8cd048d623f2",
+      "category": "助動詞",
+      "prompt": "must = have to, has to の意味と品詞を答えてください",
+      "answer": "意味：①〜しなければならない（義務）②〜に違いない（断定）／must＝助動詞、have to・has to＝助動詞の意味を持つ言葉",
+      "acceptable": []
+    },
+    {
+      "id": "6b57dfcfa82b",
+      "category": "助動詞",
+      "prompt": "日本語（質問・例文）",
+      "answer": "英語（回答・例文）",
+      "acceptable": []
+    },
+    {
+      "id": "933e3d478735",
+      "category": "助動詞",
+      "prompt": "You must not go there.（日本語に訳してください）",
+      "answer": "あなたはそこに行ってはいけない。",
+      "acceptable": []
+    },
+    {
+      "id": "e9edd3c873e4",
+      "category": "助動詞",
+      "prompt": "You don’t have to go there.（下線部を助動詞を使って書き換えてください）",
+      "answer": "You need not go there.",
+      "acceptable": []
+    },
+    {
+      "id": "454e5227c4cf",
+      "category": "助動詞",
+      "prompt": "must not~ はどういう意味ですか。",
+      "answer": "「〜してはいけない」（強い禁止）",
+      "acceptable": []
+    },
+    {
+      "id": "6f1b89ace515",
+      "category": "助動詞",
+      "prompt": "don’t have to~ / doesn’t have to~ はどういう意味ですか。",
+      "answer": "「〜する必要はない」",
+      "acceptable": []
+    },
+    {
+      "id": "f1859777e4a5",
+      "category": "助動詞",
+      "prompt": "You should go there. — You ought to go there.",
+      "answer": "あなたはそこに行くべきだ。／あなたはそこに行くほうがよい。",
+      "acceptable": []
+    },
+    {
+      "id": "6c90fd893c60",
+      "category": "助動詞",
+      "prompt": "should = ought to の意味と品詞を答えてください",
+      "answer": "意味：「〜すべき」／should＝助動詞、ought to＝助動詞の意味を持つ言葉",
+      "acceptable": []
+    },
+    {
+      "id": "dba8fd43afb2",
+      "category": "助動詞",
+      "prompt": "He may be happy.",
+      "answer": "彼は幸せであるかもしれない。",
+      "acceptable": []
+    },
+    {
+      "id": "b5dabef66c18",
+      "category": "助動詞",
+      "prompt": "You may go home.",
+      "answer": "あなたは家に帰ってもよい。",
+      "acceptable": []
+    },
+    {
+      "id": "a7d345486fe6",
+      "category": "助動詞",
+      "prompt": "助動詞 may の意味を答えてください",
+      "answer": "①〜かもしれない（推量）②〜してもよい（許可）",
+      "acceptable": []
+    },
+    {
+      "id": "737b9178f6e8",
+      "category": "助動詞",
+      "prompt": "May I come in? — Yes, you may. / No, you may not.",
+      "answer": "入ってもいいですか。— はい、いいですよ。／いいえ、いけません。",
+      "acceptable": []
+    },
+    {
+      "id": "032a3ee375fe",
+      "category": "助動詞",
+      "prompt": "Will you open the window?",
+      "answer": "窓を開けてくれませんか。",
+      "acceptable": []
+    },
+    {
+      "id": "02d6c5983e53",
+      "category": "助動詞",
+      "prompt": "Can you open the window?",
+      "answer": "窓を開けていただけませんか。",
+      "acceptable": []
+    },
+    {
+      "id": "d2756a44eaae",
+      "category": "助動詞",
+      "prompt": "Would you open the window?",
+      "answer": "窓を開けてくれませんか。",
+      "acceptable": []
+    },
+    {
+      "id": "75c4d16e1212",
+      "category": "助動詞",
+      "prompt": "Could you open the window?",
+      "answer": "窓を開けていただけませんか。",
+      "acceptable": []
+    },
+    {
+      "id": "cc353cf48428",
+      "category": "助動詞",
+      "prompt": "Shall I open the door for you? — Yes, please. / No, thank you.",
+      "answer": "あなたのためにドアを開けましょうか。— はい、お願いします。／いいえ、結構です。",
+      "acceptable": []
+    },
+    {
+      "id": "854af101b24d",
+      "category": "助動詞",
+      "prompt": "Shall we play tennis tomorrow? — Yes, let’s. / No, let’s not.",
+      "answer": "明日テニスをしましょうか。— はい、そうしましょう。／いいえ、やめておきましょう。",
+      "acceptable": []
+    },
+    {
+      "id": "95a89bd0e4e4",
+      "category": "助動詞",
+      "prompt": "You had better go home.",
+      "answer": "あなたは家に帰ったほうがよい。（had better＝〜したほうがよい）",
+      "acceptable": []
+    },
+    {
+      "id": "8d56cbe527da",
+      "category": "助動詞",
+      "prompt": "I used to live in Tokyo.",
+      "answer": "私は東京に住んでいたものだった。（used to＝過去の習慣）",
+      "acceptable": []
+    },
+    {
+      "id": "e99600ddbb86",
+      "category": "助動詞",
+      "prompt": "This story cannot be true.",
+      "answer": "この話は本当であるはずがない。（cannot＝強い疑い）",
+      "acceptable": []
+    },
+    {
+      "id": "b8504ea1246e",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "直接疑問文とは何ですか。特徴を3つ答えてください。",
+      "answer": "①疑問詞が文頭にある ②下げて読む ③yes/noでは答えられない",
+      "acceptable": []
+    },
+    {
+      "id": "5eb570f90945",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "間接疑問文とは何ですか。",
+      "answer": "疑問詞が文の途中にくる文",
+      "acceptable": []
+    },
+    {
+      "id": "131669e7ae15",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "When was he born?（日本語に訳してください）",
+      "answer": "彼はいつ生まれたか。",
+      "acceptable": []
+    },
+    {
+      "id": "316bf125de9f",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "Where does he live?（日本語に訳してください）",
+      "answer": "彼はどこに住んでいるか。",
+      "acceptable": []
+    },
+    {
+      "id": "2a91f2a9c786",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "疑問詞が主語でない疑問詞が文頭の疑問文（B型直接疑問文）の形を答えてください。",
+      "answer": "疑問詞＋普通の疑問文の形",
+      "acceptable": []
+    },
+    {
+      "id": "a49d04263a4b",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "I don’t know when he was born.",
+      "answer": "私は彼がいつ生まれたか知らない。",
+      "acceptable": []
+    },
+    {
+      "id": "89744d1b6ab2",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "I don’t know where he lives.",
+      "answer": "私は彼がどこに住んでいるか知らない。",
+      "acceptable": []
+    },
+    {
+      "id": "a9898da0f836",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "B型の直接疑問文を間接疑問文にするとき、その形を説明してください。",
+      "answer": "疑問詞＋S＋V（平叙文の語順）",
+      "acceptable": []
+    },
+    {
+      "id": "0f30a36909a0",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "Who came here yesterday?（日本語に訳してください）",
+      "answer": "誰が昨日ここに来たか。",
+      "acceptable": []
+    },
+    {
+      "id": "b83fca783aff",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "Who didn’t come here yesterday?（日本語に訳してください）",
+      "answer": "誰が昨日ここに来なかったのか。",
+      "acceptable": []
+    },
+    {
+      "id": "8bba0dd6e8ed",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "疑問詞が主語の疑問文（A型直接疑問文）の形を答えてください。",
+      "answer": "疑問詞＋S＋V（文全体が平叙文の形）",
+      "acceptable": []
+    },
+    {
+      "id": "4539ba978970",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "I don’t know who came here yesterday.",
+      "answer": "私は誰が昨日ここに来たのか知らない。",
+      "acceptable": []
+    },
+    {
+      "id": "edace05292b3",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "A型の直接疑問文を間接疑問文にするときの方法を説明してください。",
+      "answer": "A型はそのまま間接疑問文として使える。",
+      "acceptable": []
+    },
+    {
+      "id": "616a32fe813e",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "あなたは彼がどこに住んでいると思うか。（英語にしてください）",
+      "answer": "Where do you think he lives?",
+      "acceptable": []
+    },
+    {
+      "id": "5521807a5e32",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "あなたは誰が昨日ここに来たと思うか。（英語にしてください）",
+      "answer": "Who do you think came here yesterday?",
+      "acceptable": []
+    },
+    {
+      "id": "05e82439d2ef",
+      "category": "直接疑問文、間接疑問文",
+      "prompt": "私は彼がいつ生まれたのかと思う。（英語にしてください）",
+      "answer": "I wonder when he was born.",
+      "acceptable": []
+    },
+    {
+      "id": "8b968e7c8b63",
+      "category": "疑問詞＋to不定詞",
+      "prompt": "I know how to swim.（単文）",
+      "answer": "私はどのように泳ぐべきか（泳ぎ方）を知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "7d26707d6b99",
+      "category": "疑問詞＋to不定詞",
+      "prompt": "I know how I should swim.（複文）",
+      "answer": "私はどのように泳ぐべきかを知っている。",
+      "acceptable": []
+    },
+    {
+      "id": "4f02081c0a07",
+      "category": "疑問詞＋to不定詞",
+      "prompt": "I don’t know where to go.",
+      "answer": "私はどこに行くべきか知らない。",
+      "acceptable": []
+    },
+    {
+      "id": "6a6979fedb42",
+      "category": "疑問詞＋to不定詞",
+      "prompt": "I don’t know what to say.",
+      "answer": "私は何を言うべきか知らない。",
+      "acceptable": []
+    },
+    {
+      "id": "6f929c54bd4e",
+      "category": "疑問詞＋to不定詞",
+      "prompt": "Do you know which book to read?",
+      "answer": "あなたはどちらの本を読むべきか知っているか。",
+      "acceptable": []
+    },
+    {
+      "id": "b4a538473a36",
+      "category": "疑問詞＋to不定詞",
+      "prompt": "疑問詞＋to不定詞はどのように訳しますか。",
+      "answer": "「疑問詞＋訳して＋動詞＋すべき」と訳す。",
+      "acceptable": []
+    },
+    {
+      "id": "6a510ddaa8b0",
+      "category": "There is   There are 構文",
+      "prompt": "I go there every week.",
+      "answer": "私は毎週そこに行く。",
+      "acceptable": []
+    },
+    {
+      "id": "895d4965e1b7",
+      "category": "There is   There are 構文",
+      "prompt": "There is a pen on the desk.",
+      "answer": "机の上にペンがある。",
+      "acceptable": []
+    },
+    {
+      "id": "90f48ef3b3b7",
+      "category": "There is   There are 構文",
+      "prompt": "There is a cat under the table.",
+      "answer": "テーブルの下に猫がいる。",
+      "acceptable": []
+    },
+    {
+      "id": "56a26f07bbfc",
+      "category": "There is   There are 構文",
+      "prompt": "There are some pens on the desk.",
+      "answer": "机の上にいくつかのペンがある。",
+      "acceptable": []
+    },
+    {
+      "id": "4fa9bd6d5d23",
+      "category": "There is   There are 構文",
+      "prompt": "there is / there are の文について説明してください。",
+      "answer": "「〜がある、〜がいる」と訳し、主語ではなく後ろから前に訳す。主語が単数なら there is、複数なら there are。",
+      "acceptable": []
+    },
+    {
+      "id": "7f90f9983073",
+      "category": "There is   There are 構文",
+      "prompt": "Are there any pens on the desk?",
+      "answer": "机の上にいくつかのペンがありますか。",
+      "acceptable": []
+    },
+    {
+      "id": "e687f034f40c",
+      "category": "There is   There are 構文",
+      "prompt": "There are not any pens on the desk.",
+      "answer": "机の上に全然ペンがない。",
+      "acceptable": []
+    },
+    {
+      "id": "8e5da6867834",
+      "category": "There is   There are 構文",
+      "prompt": "There was a pen on the desk yesterday.",
+      "answer": "昨日机の上にペンがあった。",
+      "acceptable": []
+    },
+    {
+      "id": "e9fec0cccce1",
+      "category": "There is   There are 構文",
+      "prompt": "There will be a pen on the desk tomorrow.",
+      "answer": "明日机の上にペンがあるでしょう。",
+      "acceptable": []
+    },
+    {
+      "id": "801ad6bc86de",
+      "category": "There is   There are 構文",
+      "prompt": "There has been a pen on the desk since yesterday.",
+      "answer": "昨日から机の上にずっとペンがある。",
+      "acceptable": []
+    },
+    {
+      "id": "dfdc063d35ea",
+      "category": "第四文型 (SVOO)",
+      "prompt": "I will give you a pen.（日本語に訳してください）",
+      "answer": "私はあなたにペンをあげるでしょう。",
+      "acceptable": []
+    },
+    {
+      "id": "6fee62b49296",
+      "category": "第四文型 (SVOO)",
+      "prompt": "I will make you breakfast.（日本語に訳してください）",
+      "answer": "私はあなたに朝食を作るでしょう。",
+      "acceptable": []
+    },
+    {
+      "id": "e02db89a15de",
+      "category": "第四文型 (SVOO)",
+      "prompt": "I will ask him a question.（日本語に訳してください）",
+      "answer": "私は彼に質問をするでしょう。",
+      "acceptable": []
+    },
+    {
+      "id": "6c8c35e7b468",
+      "category": "第四文型 (SVOO)",
+      "prompt": "第四文型の英文はどのように訳しますか。",
+      "answer": "「Sは人に物をVする」と訳す。",
+      "acceptable": []
+    },
+    {
+      "id": "e95a7323a302",
+      "category": "第四文型 (SVOO)",
+      "prompt": "「私はあなたにペンをあげるでしょう。」（第三文型で英作してください）",
+      "answer": "I will give a pen to you.",
+      "acceptable": []
+    },
+    {
+      "id": "a0eebb6440f2",
+      "category": "第四文型 (SVOO)",
+      "prompt": "「私はあなたに朝食を作るでしょう。」（第三文型で英作してください）",
+      "answer": "I will make breakfast for you.",
+      "acceptable": []
+    },
+    {
+      "id": "7194a6504c54",
+      "category": "第四文型 (SVOO)",
+      "prompt": "「私は彼に質問をするでしょう。」（第三文型で英作してください）",
+      "answer": "I will ask a question of him.",
+      "acceptable": []
+    },
+    {
+      "id": "63b074d9d980",
+      "category": "第四文型 (SVOO)",
+      "prompt": "第四文型（SVOO）を第三文型（SVO＋副詞句）に書き換えるとき、副詞にくる前置詞はいくつありますか。",
+      "answer": "3つ（to, for, of）",
+      "acceptable": []
+    },
+    {
+      "id": "fa17795f179b",
+      "category": "第四文型 (SVOO)",
+      "prompt": "toをとる動詞の例",
+      "answer": "give, show, send, teach, lend など",
+      "acceptable": []
+    },
+    {
+      "id": "df0bda8438ae",
+      "category": "第四文型 (SVOO)",
+      "prompt": "forをとる動詞の例",
+      "answer": "choose, find, get, buy, make, cook, play, sing など",
+      "acceptable": []
+    },
+    {
+      "id": "a76cba48483d",
+      "category": "第四文型 (SVOO)",
+      "prompt": "ofをとる動詞の例",
+      "answer": "ask など",
+      "acceptable": []
+    },
+    {
+      "id": "eaaa0672ee7b",
+      "category": "第四文型 (SVOO)",
+      "prompt": "第四文型の間接目的語と直接目的語は何ですか。",
+      "answer": "「人に」が間接目的語、「物を」が直接目的語。SVOOのVは授与動詞と呼ばれる。",
+      "acceptable": []
+    },
+    {
+      "id": "d9fb52b53122",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I will make you happy.（日本語に訳し、文型を答えてください）",
+      "answer": "私はあなたを幸せにさせるでしょう。（SVOC＝第五文型）",
+      "acceptable": []
+    },
+    {
+      "id": "894cf2296805",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "第五文型（SVOC）の特徴を説明してください。",
+      "answer": "① O＝C という関係がある。② O が C の主語になる。③ 原則「SはOがCであるとVする」と訳す。",
+      "acceptable": []
+    },
+    {
+      "id": "a937ab067a22",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I will make him go there.（日本語に訳し、文型を答えてください）",
+      "answer": "私は彼をそこに行かせるでしょう。（SVOC＝第五文型）",
+      "acceptable": []
+    },
+    {
+      "id": "af44234fc10e",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I will let him go there.（日本語に訳し、文型を答えてください）",
+      "answer": "私は彼をそこに行かせるでしょう。（SVOC）",
+      "acceptable": []
+    },
+    {
+      "id": "ba0215375e2e",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I will have him go there.（日本語に訳し、文型を答えてください）",
+      "answer": "私は彼にそこに行ってもらうでしょう。（SVOC）",
+      "acceptable": []
+    },
+    {
+      "id": "a2fd1dbd987a",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "使役動詞 make, let, have があると文型は？",
+      "answer": "SVOC（第五文型）になる。Cに来るのは「原形不定詞（toなし不定詞）」で、名詞的用法。",
+      "acceptable": []
+    },
+    {
+      "id": "85c3ce57ab8f",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "使役動詞の意味の違いを説明してください。",
+      "answer": "make＝強制的にさせる／let＝自然に・許してさせる／have＝頼んでしてもらう",
+      "acceptable": []
+    },
+    {
+      "id": "8828dc1d9e07",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I will tell him to come here.（文型を答えてください）",
+      "answer": "私は彼にここに来るように言うでしょう。（SVO＋to不定詞）",
+      "acceptable": []
+    },
+    {
+      "id": "3b8b7656c4ff",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "SVO＋to不定詞について説明してください。",
+      "answer": "① O＝to という関係がある。② O が to の主語になる。③ 原則「SはOがtoすることをVする」と訳す。",
+      "acceptable": []
+    },
+    {
+      "id": "5ed79d2bc33a",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "tell A to～ はどのように訳しますか。",
+      "answer": "「人に〜するように言う」",
+      "acceptable": []
+    },
+    {
+      "id": "9162bf3b030f",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I told him not to come here.",
+      "answer": "私は彼にここに来ないように言った。（否定は to の前に not/never を置く）",
+      "acceptable": []
+    },
+    {
+      "id": "9fb7cf7e4722",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "日本語（質問・例文）",
+      "answer": "英語（回答・例文）",
+      "acceptable": []
+    },
+    {
+      "id": "bd7df5586678",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I will ask him to come here.",
+      "answer": "私は彼にここに来るように頼むつもりだ。（SVO＋to不定詞）",
+      "acceptable": []
+    },
+    {
+      "id": "b77c8027a006",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I asked him never to come here.",
+      "answer": "私は彼に決してここに来ないように頼んだ。",
+      "acceptable": []
+    },
+    {
+      "id": "709d9fd448e9",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "ask A to〜 はどのように訳しますか。",
+      "answer": "「人に〜するように頼む」（＝人が〜することを頼む）",
+      "acceptable": []
+    },
+    {
+      "id": "80587de9a884",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I want you to go to school.",
+      "answer": "私はあなたに学校に行ってほしい。",
+      "acceptable": []
+    },
+    {
+      "id": "7c50badc145a",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I would like you to go to school.",
+      "answer": "私はあなたに学校に行ってほしい。",
+      "acceptable": []
+    },
+    {
+      "id": "c796cbfae3c4",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I will help you to go there.",
+      "answer": "私はあなたがそこに行くのを手伝うでしょう。（SVO＋to不定詞）",
+      "acceptable": []
+    },
+    {
+      "id": "533e8eeb7602",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I will help you go there.",
+      "answer": "私はあなたがそこに行くのを手伝うでしょう。（SVOC）",
+      "acceptable": []
+    },
+    {
+      "id": "480c6a512c1f",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I saw him go to school.",
+      "answer": "私は彼が学校に行くのを見た。（SVOC）",
+      "acceptable": []
+    },
+    {
+      "id": "219992ef6b68",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I heard him sing.",
+      "answer": "私は彼が歌うのを聞いた。（SVOC）",
+      "acceptable": []
+    },
+    {
+      "id": "2ab1ad69b98a",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I felt my house shake.",
+      "answer": "私は自分の家が揺れるのを感じた。（SVOC）",
+      "acceptable": []
+    },
+    {
+      "id": "e14ca4efa0b4",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "「見る・聞く・感じる」知覚動詞があると文型はどうなりますか。",
+      "answer": "SVOC（第五文型）になる。Cには原形不定詞が来る。",
+      "acceptable": []
+    },
+    {
+      "id": "79b05bf5c6f6",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I made him cry.",
+      "answer": "私は彼を泣かせた。",
+      "acceptable": []
+    },
+    {
+      "id": "d1bda4cbd385",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "「彼は私によって泣かされた。」（英語にしてください）",
+      "answer": "He was made to cry by me.",
+      "acceptable": []
+    },
+    {
+      "id": "820970bdd527",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "I saw him play tennis.",
+      "answer": "私は彼がテニスをするのを見た。",
+      "acceptable": []
+    },
+    {
+      "id": "dc115b7e7857",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "「彼は私によってテニスをするのを見られた。」（英語にしてください）",
+      "answer": "He was seen to play tennis by me.",
+      "acceptable": []
+    },
+    {
+      "id": "3897295ba702",
+      "category": "第五文型（SVOC）と SVO to不定詞",
+      "prompt": "原形不定詞は受け身になるとどうなりますか。",
+      "answer": "「to」が戻って to不定詞になる。",
+      "acceptable": []
+    },
+    {
+      "id": "4d30b898d45c",
+      "category": "仮主語it",
+      "prompt": "To speak English with an American is easy.",
+      "answer": "アメリカ人と英語を話すことは簡単だ。",
+      "acceptable": []
+    },
+    {
+      "id": "50c40b67483b",
+      "category": "仮主語it",
+      "prompt": "It is easy to speak English with an American.",
+      "answer": "アメリカ人と英語を話すことは簡単だ。",
+      "acceptable": []
+    },
+    {
+      "id": "da8414ba3219",
+      "category": "仮主語it",
+      "prompt": "②番の It の名称は何ですか。",
+      "answer": "仮主語（形式主語）：「それは」と訳さず、不定詞の名詞的用法を受ける主語",
+      "acceptable": []
+    },
+    {
+      "id": "0ae950f6db53",
+      "category": "仮主語it",
+      "prompt": "It is easy for me to speak English.",
+      "answer": "私にとって（私が）英語を話すことは簡単だ。",
+      "acceptable": []
+    },
+    {
+      "id": "6c3f142fac63",
+      "category": "仮主語it",
+      "prompt": "不定詞の真主語（for〜）について何が言えますか。",
+      "answer": "場所が to の前にあって、to より先に訳す。",
+      "acceptable": []
+    },
+    {
+      "id": "7d93c5ef9d2d",
+      "category": "仮主語it",
+      "prompt": "不定詞の真主語は不定詞の名詞的用法以外にも付きますか。",
+      "answer": "形容詞的用法や副詞的用法にも付く。",
+      "acceptable": []
+    },
+    {
+      "id": "4d51435bfbf8",
+      "category": "仮主語it",
+      "prompt": "I have a book for you to read.",
+      "answer": "私はあなたが読むための本を持っている。（形容詞的用法）",
+      "acceptable": []
+    },
+    {
+      "id": "1a79ed493600",
+      "category": "仮主語it",
+      "prompt": "I stepped aside for her to enter.",
+      "answer": "私は彼女が入れるように脇によけた。（副詞的用法）",
+      "acceptable": []
+    },
+    {
+      "id": "4b3c93701c61",
+      "category": "仮主語it",
+      "prompt": "It is careless for you to make such a mistake.（誤りを訂正してください）",
+      "answer": "It is careless of you to make such a mistake.",
+      "acceptable": []
+    },
+    {
+      "id": "c9de554f566a",
+      "category": "仮主語it",
+      "prompt": "It is careless of you to make such a mistake.（日本語に訳してください）",
+      "answer": "あなたがそのような間違いをするなんて不注意です。",
+      "acceptable": []
+    },
+    {
+      "id": "e5be34646bdd",
+      "category": "so–that構文 too〜to構文",
+      "prompt": "He is so young that he can work hard.（日本語に訳してください）",
+      "answer": "彼はそんなに若いので、一生懸命働くことができる。",
+      "acceptable": []
+    },
+    {
+      "id": "f460cbcbea6d",
+      "category": "so–that構文 too〜to構文",
+      "prompt": "so〜that S+V はどのように訳しますか。",
+      "answer": "「そんなに〜なのでSはVだ」（結果）",
+      "acceptable": []
+    },
+    {
+      "id": "28936d953663",
+      "category": "so–that構文 too〜to構文",
+      "prompt": "He is young enough to work hard.（日本語に訳してください）",
+      "answer": "彼は一生懸命働けるほど（働くのに十分）若い。",
+      "acceptable": []
+    },
+    {
+      "id": "35e75b34d8c1",
+      "category": "so–that構文 too〜to構文",
+      "prompt": "He is so young that he cannot drive a car.（日本語に訳してください）",
+      "answer": "彼はそんなに若いので、車を運転することができない。",
+      "acceptable": []
+    },
+    {
+      "id": "4ef7beb27ec0",
+      "category": "so–that構文 too〜to構文",
+      "prompt": "He is too young to drive a car.（日本語に訳してください）",
+      "answer": "彼はあまりにも若すぎて、車を運転することができない。",
+      "acceptable": []
+    },
+    {
+      "id": "72ee521e944e",
+      "category": "so–that構文 too〜to構文",
+      "prompt": "This coffee is so hot that I cannot drink it.（日本語に訳してください）",
+      "answer": "このコーヒーはそんなに熱いので、私はそれを飲むことができない。",
+      "acceptable": []
+    },
+    {
+      "id": "1a9ad72a7cd7",
+      "category": "so–that構文 too〜to構文",
+      "prompt": "This coffee is too hot for me to drink.（日本語に訳してください）",
+      "answer": "このコーヒーは私が飲むにはあまりにも熱すぎる。",
+      "acceptable": []
+    },
+    {
+      "id": "cb2c0ed7c9d9",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I am as young as Tom.",
+      "answer": "私はトムと同じくらい若いです。",
+      "acceptable": []
+    },
+    {
+      "id": "ad889d17451a",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "He is as rich as I.",
+      "answer": "彼は私と同じくらい金持ちです。",
+      "acceptable": []
+    },
+    {
+      "id": "5e6183c3f7d1",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "as A as B はどういう意味ですか。",
+      "answer": "「Bと同じくらいA」（同等比較）",
+      "acceptable": []
+    },
+    {
+      "id": "acd81a429822",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I am not as young as Tom.",
+      "answer": "私はトムほど若くない。",
+      "acceptable": []
+    },
+    {
+      "id": "6b7fe2e5f76d",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "not as A as B はどういう意味ですか。",
+      "answer": "「BほどAではない」（= not so A as B）",
+      "acceptable": []
+    },
+    {
+      "id": "b2886635ec6e",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I have as many books as he.",
+      "answer": "私は彼と同じくらいたくさんの本を持っている。",
+      "acceptable": []
+    },
+    {
+      "id": "2264b8cf2cae",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I do not have as much money as he.",
+      "answer": "私は彼ほどたくさんのお金を持っていない。",
+      "acceptable": []
+    },
+    {
+      "id": "10ade24994bc",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I will run as fast as I can.",
+      "answer": "私はできるだけ速く走るつもりだ。",
+      "acceptable": []
+    },
+    {
+      "id": "8ceb86a67f3f",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I am younger than Tom.",
+      "answer": "私はトムよりも若いです。",
+      "acceptable": []
+    },
+    {
+      "id": "9679ddb490e1",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "He is richer than I.",
+      "answer": "彼は私よりも金持ちです。",
+      "acceptable": []
+    },
+    {
+      "id": "237a81a3aef8",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I can run faster than you.",
+      "answer": "私はあなたよりも速く走ることができる。",
+      "acceptable": []
+    },
+    {
+      "id": "403ed03108ab",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I am the youngest in the class.",
+      "answer": "私はクラスの中で一番若いです。",
+      "acceptable": []
+    },
+    {
+      "id": "79ff5c61808c",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "He is the richest of us.",
+      "answer": "彼は私たちの中で一番金持ちです。",
+      "acceptable": []
+    },
+    {
+      "id": "16d9bdb89467",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "Tom can run the fastest of the three.",
+      "answer": "トムは3人の中で一番速く走ることができる。",
+      "acceptable": []
+    },
+    {
+      "id": "911bd96e4b0f",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "形容詞や副詞の比較級や最上級の作り方を説明してください。",
+      "answer": "原級に -er をつけて比較級、-est をつけて最上級を作る。最上級には必ず the をつける。",
+      "acceptable": []
+    },
+    {
+      "id": "90ddcd12e750",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "He is as popular as I.",
+      "answer": "彼は私と同じくらい人気がある。",
+      "acceptable": []
+    },
+    {
+      "id": "0a4acc81ce0a",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "He is more popular than I.",
+      "answer": "彼は私よりもっと人気がある。",
+      "acceptable": []
+    },
+    {
+      "id": "578dbf6ce330",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "He is the most popular in the class.",
+      "answer": "彼はクラスの中で一番人気がある。",
+      "acceptable": []
+    },
+    {
+      "id": "0af63b26146a",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "日本語（質問・例文）",
+      "answer": "英語（回答・例文）",
+      "acceptable": []
+    },
+    {
+      "id": "d4456798af4b",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "She is as beautiful as her sister.",
+      "answer": "彼女は彼女の妹と同じくらい美しいです。",
+      "acceptable": []
+    },
+    {
+      "id": "6bc6bc9f7ddd",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "She is more beautiful than her sister.",
+      "answer": "彼女は彼女の妹よりもっと美しいです。",
+      "acceptable": []
+    },
+    {
+      "id": "ff2aff978b3a",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "She is the most beautiful of the three.",
+      "answer": "彼女は3人の中で一番美しいです。",
+      "acceptable": []
+    },
+    {
+      "id": "f590e56f079a",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "音節が2つ以上の長い形容詞、〜ingで終わる形容詞、形容詞に -ly をつけた副詞の比較級・最上級の作り方を説明してください。",
+      "answer": "原級の前に more をつけて比較級、most をつけて最上級を作る。",
+      "acceptable": []
+    },
+    {
+      "id": "276dac135f70",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "This book is as good as that one.",
+      "answer": "この本はあの本と同じくらい良いです。",
+      "acceptable": []
+    },
+    {
+      "id": "26030871f9f3",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "This book is better than that one.",
+      "answer": "この本はあの本よりもっと良いです。",
+      "acceptable": []
+    },
+    {
+      "id": "5d7adb1e8a31",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "This book is the best of all.",
+      "answer": "この本はすべての中で一番良いです。",
+      "acceptable": []
+    },
+    {
+      "id": "385fdc4d3738",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I can speak English as well as Tom.",
+      "answer": "私はトムと同じくらい上手に英語を話すことができる。",
+      "acceptable": []
+    },
+    {
+      "id": "ade32c7e2f3f",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I can speak English better than Tom.",
+      "answer": "私はトムよりもっと上手に英語を話すことができる。",
+      "acceptable": []
+    },
+    {
+      "id": "58a10948e8ab",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I can speak English the best in the class.",
+      "answer": "私はクラスの中で一番上手に英語を話すことができる。",
+      "acceptable": []
+    },
+    {
+      "id": "43fca8725c82",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I like dogs better than cats.",
+      "answer": "私は猫より（もっと）犬が好きだ。",
+      "acceptable": []
+    },
+    {
+      "id": "f67d95e5d967",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "I like dogs the best of all animals.",
+      "answer": "私はすべての動物の中で一番犬が好きだ。",
+      "acceptable": []
+    },
+    {
+      "id": "eff291d4a102",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "He is much taller than I.",
+      "answer": "彼は私よりずっと背が高いです。／much＝比較級を強める語",
+      "acceptable": []
+    },
+    {
+      "id": "3efd64033807",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "This book is three times as long as that one.",
+      "answer": "この本はあの本より3倍長いです。",
+      "acceptable": []
+    },
+    {
+      "id": "5b24fe0c2231",
+      "category": "同等比較・比較級・最上級",
+      "prompt": "Tom ran as fast as possible.",
+      "answer": "トムはできるだけ速く走った。",
+      "acceptable": []
+    }
+  ]
+}
